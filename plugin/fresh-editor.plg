@@ -21,12 +21,12 @@
   ]]>
   </CHANGES>
 
-  <FILE Name="/boot/config/plugins/&name;/fresh-editor.png">
-    <URL>https://raw.githubusercontent.com/johnngone/fresh-editor-unraid/main/plugin/fresh-editor.png</URL>
+  <FILE Name="/boot/config/plugins/&name;/fresh_icon.png">
+    <URL>https://raw.githubusercontent.com/johnngone/fresh-editor-unraid/main/plugin/fresh_icon.png</URL>
   </FILE>
   
-  <FILE Name="/usr/local/emhttp/plugins/&name;/fresh-editor.png">
-    <LOCAL>/boot/config/plugins/&name;/fresh-editor.png</LOCAL>
+  <FILE Name="/usr/local/emhttp/plugins/&name;/fresh_icon.png">
+    <LOCAL>/boot/config/plugins/&name;/fresh_icon.png</LOCAL>
   </FILE>
 
   <FILE Name="/usr/local/emhttp/plugins/&name;/README.md">
