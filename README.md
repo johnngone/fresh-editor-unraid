@@ -1,6 +1,6 @@
 
 # Fresh Editor (Unraid Plugin)
-<img width="128" height="128" alt="Fresh editor icon." src="https://raw.githubusercontent.com/johnngone/fresh-editor-unraid/main/plugin/fresh-editor.png" />
+<img width="128" height="128" alt="Fresh editor icon." src="https://raw.githubusercontent.com/johnngone/fresh-editor-unraid/main/plugin/fresh_icon.png" />
 
 An Unraid plugin that installs **Fresh**, a modern, full-featured terminal text editor with familiar keybindings, mouse support, and IDE-level features.
 
