@@ -2,10 +2,10 @@
 <!DOCTYPE PLUGIN [
   <!ENTITY name    "fresh-editor">
   <!ENTITY author  "johnngone">
-  <!ENTITY version "2026.11.16">
+  <!ENTITY version "2026.11.30">
   <!ENTITY gitURL    "https://github.com/johnngone/fresh-editor-unraid">
   <!ENTITY pluginURL "https://raw.githubusercontent.com/johnngone/fresh-editor-unraid/main/plugin/fresh-editor.plg">
-  <!ENTITY appImageURL "https://github.com/sinelaw/fresh/releases/download/v0.5.9/fresh-editor-0.5.9-x86_64.AppImage">
+  <!ENTITY appImageURL "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-0.5.10-x86_64.AppImage">
 ]>
 <PLUGIN
   name="&name;"
